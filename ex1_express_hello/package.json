@@ -1,0 +1,32 @@
+{
+  "name": "ex1_express_hello",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "clean": "rm -rf node_modules/ package-log.json",
+    "start": "node --watch --env-file=.env index.js",
+    "eslint": "npx eslint .",
+    "test": "npx cross-env NODE_ENV=test npx c8 mocha test/**/*.test.js",
+    "eslint:fix": "npx eslint . --fix"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "morgan": "^1.10.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "c8": "^11.0.0",
+    "chai": "^6.2.2",
+    "cross-env": "^10.1.0",
+    "eslint": "^10.0.3",
+    "globals": "^17.4.0",
+    "mocha": "^11.7.5",
+    "supertest": "^7.2.2"
+  }
+}
